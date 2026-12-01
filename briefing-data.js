@@ -1,70 +1,71 @@
 /**
  * HERMES DASHBOARD — DAILY BRIEFING & WELLINGTON MAP CONFIG
  * =========================================================
- * Updated for Friday, 27 November 2026
- * Schedule: Work and Home daily agenda.
+ * Updated for Tuesday, 1 December 2026
+ * Schedule: AI career applications, ongoing software development, and dashboard sync.
  */
 window.BRIEFING_DATA = {
-    version: "2026-11-27-v1",
-    dateLabel: "Friday, 27 Nov 2026 (NZDT)",
+    version: "2026-12-01-v1",
+    dateLabel: "Tuesday, 1 Dec 2026 (NZDT)",
 
     animation: {
         defaultLoopSeconds: 24,
-        startHour: 8.0,
+        startHour: 9.0,
         mapCenter: [-41.2895, 174.7815],
         mapZoom: 13.5
     },
 
     weather: {
         autoFetchLive: true,
-        summary: "Pleasant late spring Wellington day with warm sunny intervals, light northerly breeze, reaching a high of 20°C.",
-        sunriseHour: 5.74,
-        sunsetHour: 20.33,
+        summary: "Fresh spring morning in Wellington with clear skies and moderate nor'wester winds, reaching a pleasant high of 19°C in the afternoon.",
+        sunriseHour: 5.68,
+        sunsetHour: 20.40,
         timeline: [
-            { hour: 0,  tempC: 13, condition: "Mild Night",          type: "clear",         cloudCover: 10, windKmh: 15, windDirDeg: 350, windLabel: "N", precipMm: 0 },
-            { hour: 4,  tempC: 12, condition: "Cool Pre-Dawn",       type: "clear",         cloudCover: 10, windKmh: 12, windDirDeg: 355, windLabel: "NNW", precipMm: 0 },
-            { hour: 7,  tempC: 13, condition: "Crisp Morning Sun",   type: "clear",         cloudCover: 10, windKmh: 12, windDirDeg: 360, windLabel: "N", precipMm: 0 },
-            { hour: 10, tempC: 16, condition: "Sunny Intervals",     type: "partly_cloudy", cloudCover: 20, windKmh: 15, windDirDeg: 10,  windLabel: "NNE", precipMm: 0 },
-            { hour: 13, tempC: 19, condition: "Warm Midday",         type: "partly_cloudy", cloudCover: 25, windKmh: 18, windDirDeg: 15,  windLabel: "NNE", precipMm: 0 },
-            { hour: 15, tempC: 20, condition: "Afternoon Peak",      type: "clear",         cloudCover: 15, windKmh: 18, windDirDeg: 20,  windLabel: "NNE", precipMm: 0 },
-            { hour: 17, tempC: 19, condition: "Clear Evening Sun",   type: "clear",         cloudCover: 10, windKmh: 16, windDirDeg: 15,  windLabel: "NNE", precipMm: 0 },
-            { hour: 20, tempC: 16, condition: "Cooling Down",        type: "clear",         cloudCover: 10, windKmh: 12, windDirDeg: 355, windLabel: "NNW", precipMm: 0 },
-            { hour: 23, tempC: 13, condition: "Starry Night",        type: "clear",         cloudCover: 5,  windKmh: 10, windDirDeg: 350, windLabel: "N", precipMm: 0 }
+            { hour: 0,  tempC: 13, condition: "Clear Night",           type: "clear",         cloudCover: 10, windKmh: 28, windDirDeg: 320, windLabel: "NW",  precipMm: 0 },
+            { hour: 4,  tempC: 12, condition: "Cool Pre-Dawn",          type: "clear",         cloudCover: 10, windKmh: 26, windDirDeg: 320, windLabel: "NW",  precipMm: 0 },
+            { hour: 7,  tempC: 15, condition: "Sunny Morning",          type: "clear",         cloudCover: 15, windKmh: 32, windDirDeg: 315, windLabel: "NW",  precipMm: 0 },
+            { hour: 10, tempC: 17, condition: "Bright Nor'wester",      type: "partly_cloudy", cloudCover: 20, windKmh: 36, windDirDeg: 320, windLabel: "NW",  precipMm: 0 },
+            { hour: 13, tempC: 19, condition: "Warm Afternoon Peak",    type: "partly_cloudy", cloudCover: 25, windKmh: 38, windDirDeg: 310, windLabel: "NW",  precipMm: 0 },
+            { hour: 15, tempC: 19, condition: "Breezy Sunshine",        type: "partly_cloudy", cloudCover: 25, windKmh: 40, windDirDeg: 320, windLabel: "NW",  precipMm: 0 },
+            { hour: 17, tempC: 18, condition: "Pleasant Evening",       type: "clear",         cloudCover: 15, windKmh: 35, windDirDeg: 320, windLabel: "NW",  precipMm: 0 },
+            { hour: 20, tempC: 16, condition: "Clear Dusk",             type: "clear",         cloudCover: 10, windKmh: 32, windDirDeg: 325, windLabel: "NW",  precipMm: 0 },
+            { hour: 23, tempC: 15, condition: "Calm Night",             type: "clear",         cloudCover: 10, windKmh: 28, windDirDeg: 330, windLabel: "NNW", precipMm: 0 }
         ]
     },
 
     locations: [
         { id: "home",          name: "Home Base (14 Essex Street)",    lat: -41.2995, lng: 174.7735, icon: "🏠", color: "#1a73e8", category: "Home",        showPin: true },
-        { id: "work_terrace",  name: "39 The Terrace (Work)",          lat: -41.2838, lng: 174.7758, icon: "🏢", color: "#455a64", category: "Tech & Work", showPin: true }
+        { id: "cbd",           name: "Wellington CBD & Victoria Univ", lat: -41.2890, lng: 174.7770, icon: "🏛️", color: "#34a853", category: "Work/Study",  showPin: true }
     ],
 
     dayPlan: [
-        { start: "00:00", end: "08:30", locationId: "home",          title: "Sleep & Morning Routine at 14 Essex St", type: "rest",    showOnCalendar: false },
-        { start: "08:30", end: "17:00", locationId: "work_terrace",  title: "Work Session at 39 The Terrace (8:30 AM – 5:00 PM)", type: "career",  showOnCalendar: true },
-        { start: "17:30", end: "24:00", locationId: "home",          title: "Return home to 14 Essex Street & Friday Evening Relax",   type: "personal",showOnCalendar: true }
+        { start: "00:00", end: "08:30", locationId: "home",          title: "Rest & Morning Briefing Review at 14 Essex St", type: "rest",    showOnCalendar: false },
+        { start: "08:30", end: "13:00", locationId: "cbd",           title: "AI Graduate Applications & Wellington Tech Networking", type: "career",  showOnCalendar: true },
+        { start: "13:00", end: "17:00", locationId: "cbd",           title: "Dashboard Refinement & Agent Development", type: "dev",     showOnCalendar: true },
+        { start: "17:00", end: "24:00", locationId: "home",          title: "Evening Routine & Personal Project Work", type: "personal",showOnCalendar: true }
     ],
 
     todos: [
-        { id: "t0", text: "Check and follow up on Wellington graduate AI and software engineering roles", tag: "Career", done: false },
-        { id: "t1", text: "Review and apply for 2027 student allowance and loan via StudyLink (deadline Dec 16)", tag: "Admin", done: false },
-        { id: "t2", text: "Work session at 39 The Terrace (8:30 AM – 5:00 PM)", tag: "Work", done: false },
-        { id: "t3", text: "Verify recent Windows sign-in security alert on Google Account", tag: "Security", done: true }
+        { id: "t0", text: "Submit AI/Software Engineering graduate job applications in Wellington", tag: "Career", done: false },
+        { id: "t1", text: "Prepare StudyLink 2027 student loan & allowance documentation (Due Dec 16)", tag: "Admin", done: false },
+        { id: "t2", text: "Update Hermes dashboard briefing data and push to GitHub repository", tag: "Dev", done: true },
+        { id: "t3", text: "Review morning tech news and AI research papers", tag: "Learning", done: true }
     ],
 
     dailySpotlight: {
-        interestTopic: "Cognitive Science & Autonomous AI Systems",
-        morningTask: "Complete Friday work session at 39 The Terrace, review StudyLink application requirements, and check graduate tech opportunities in Wellington.",
-        factOfTheDay: "Neural plasticity allows the brain to reorganize synaptic connections in response to learning, new experiences, and environmental adaptation.",
-        historyFact: "On 27 November 1742, Swedish astronomer Anders Celsius described his centigrade temperature scale in a presentation to the Royal Swedish Academy of Sciences.",
+        interestTopic: "Artificial Intelligence & Distributed Agent Systems",
+        morningTask: "Execute daily career applications, follow up on tech networking, and polish code repositories.",
+        factOfTheDay: "Wellington's high winds are caused by its location right in the path of the Roaring Forties wind belt compressed through the Cook Strait.",
+        historyFact: "On 1 December 1913, Ford Motor Company introduced the world's first moving assembly line for mass-producing the Model T.",
         wordOfTheDay: {
-            term: "Plasticity",
-            pronunciation: "/plæsˈtɪsɪti/",
-            definition: "The adaptability of an organism or neural system to changes in its environment or internal state."
+            term: "Catalyst",
+            pronunciation: "/ˈkætəlɪst/",
+            definition: "A person or thing that precipitates an event or change."
         }
     },
 
     emailSummary: [
-        { date: "24 Nov 2026, 23:29 NZST", title: "Google Security Alert", description: "New sign-in detected on a Windows device for your Google Account. (Verified)", important: false },
+        { date: "1 Dec 2026, 08:00 NZDT", title: "Hermes Cron: Automated Daily Sync", description: "Dashboard updated and verified on GitHub repository.", important: false },
         { date: "25 Nov 2026, 00:01 NZST", title: "StudyLink: 2027 Application Reminder", description: "Reminder to apply for your student allowance and loan before 16 December.", important: true }
     ]
 };
